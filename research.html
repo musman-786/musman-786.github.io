@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research focus and interests of Muhammad Usman in AI-driven wireless communications, OTFS, LEO satellite networks, and adaptive neural inference.">
+<meta name="theme-color" content="#0a1527">
+<title>Research Focus | Muhammad Usman</title>
+<link rel="stylesheet" href="style.css">
+<script src="network.js" defer></script>
+<style>
+/* Research-page styles only. The shared website CSS stays unchanged. */
+.rf-main {padding-top:30px!important;}
+.rf-hero {display:grid;grid-template-columns:1.1fr .9fr;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);margin-bottom:30px;}
+.rf-hero-copy {padding:clamp(25px,4.2vw,56px);align-self:center;}
+.rf-hero-copy h1 {font-size:clamp(36px,4.5vw,57px);line-height:1.12;letter-spacing:-.045em;color:var(--ink);margin:0 0 12px;}
+.rf-hero-copy .rf-lead {font-size:clamp(16px,1.8vw,20px);line-height:1.45;font-weight:700;color:var(--accent2);margin-bottom:12px;}
+.rf-hero-copy p {color:var(--muted);font-size:15px;line-height:1.75;max-width:610px;}
+.rf-hero-img {min-height:250px;position:relative;background:#b5cde0 url('connected-city.webp') center/cover no-repeat;}
+.rf-hero-img::after {content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,64,89,.05),transparent);}
+.rf-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;}
+.rf-card {min-width:0;display:flex;flex-direction:column;gap:14px;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:15px;transition:border-color .2s,transform .2s;}
+.rf-card:hover {border-color:var(--accent2);transform:translateY(-2px);}
+.rf-card:first-child {grid-column:1/-1;}
+.rf-card-heading {display:flex;align-items:center;gap:13px;}
+.rf-card-heading .wp-glyph {margin:0;flex:0 0 54px;width:54px;height:54px;}
+.rf-card-heading .wp-glyph svg {width:31px;height:31px;}
+.rf-card h2 {font-size:clamp(19px,2vw,24px);letter-spacing:-.025em;line-height:1.3;color:var(--ink);margin-bottom:3px;}
+.rf-subtitle {font-size:13px;color:var(--accent2);font-weight:700;margin:0;}
+.rf-description {font-size:15px;line-height:1.75;color:var(--muted);max-width:1000px;margin:0;}
+.rf-tags {display:flex;flex-wrap:wrap;gap:7px;list-style:none;margin-top:auto;padding:0;}
+.rf-tags li {font-size:12px;line-height:1.3;color:var(--accent2);background:var(--soft);border:1px solid var(--line);border-radius:100px;padding:6px 10px;font-weight:600;}
+.rf-bottom {margin-top:24px;margin-bottom:4px;display:flex;justify-content:space-between;align-items:center;gap:20px;border:1px solid var(--line);background:var(--surface);padding:24px 26px;border-radius:14px;}
+.rf-bottom h2 {font-size:21px;color:var(--ink);letter-spacing:-.02em;}
+.rf-bottom p {font-size:14px;color:var(--muted);margin-top:4px;}
+.rf-bottom .wp-actions {margin:0;flex-shrink:0;}
+@media(max-width:800px){.rf-hero{grid-template-columns:1fr;}.rf-hero-img{min-height:190px;aspect-ratio:3/1;}.rf-grid{grid-template-columns:1fr;}.rf-card{padding:21px;}.rf-bottom{flex-direction:column;align-items:flex-start;}.rf-main{padding-top:20px!important;}}
+@media(max-width:520px){.rf-card{padding:17px;}.rf-description{font-size:14px;}.rf-card-heading .wp-glyph{width:45px;height:45px;flex-basis:45px;}.rf-card-heading .wp-glyph svg{width:26px;height:26px;}.rf-bottom{padding:18px;}.rf-hero-copy{padding:23px;}}
+@media(prefers-reduced-motion:reduce){.rf-card{transition:none;}}
+</style>
+</head>
+<body class="wp-home wp-floating-home">
+<a class="wp-skip" href="#main">Skip to content</a>
+<header class="wp-header">
+  <div class="wp-nav-inner">
+    <a class="wp-brand" href="index.html"><span class="wp-mark" aria-hidden="true">MU</span><strong>Muhammad Usman</strong></a>
+    <nav class="wp-nav" aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="education.html">Education</a>
+      <a href="research.html" aria-current="page">Research Focus</a>
+      <a href="publications.html">Publications</a>
+      <!-- <a href="activities.html">Academic Service</a> -->
+      <a href="gallery.html">Conference Gallery</a>
+    </nav>
+    <div class="wp-header-actions"><button id="theme-toggle" class="wp-theme" type="button" aria-label="Switch to dark theme" title="Switch theme">◐</button><a class="wp-contact-link" href="index.html#contact">Contact <span aria-hidden="true">↗</span></a></div>
+  </div>
+</header>
+<main id="main" class="wp-main rf-main">
+<section class="rf-hero" aria-labelledby="research-title">
+  <div class="rf-hero-copy">
+    <h1 id="research-title">Research Focus</h1>
+    <p class="rf-lead">AI-driven channel estimation for next-generation wireless networks.</p>
+    <p>My research focuses on developing intelligent, robust, and computationally efficient channel estimation techniques for next-generation wireless communication systems. I investigate artificial intelligence and deep learning approaches to address channel estimation challenges in dynamic terrestrial and non-terrestrial environments, particularly under high mobility, Doppler effects, and complex propagation conditions.</p>
+  </div>
+  <div class="rf-hero-img" role="img" aria-label="Illustrative city landscape with connected wireless infrastructure"></div>
+</section>
+<section class="rf-grid" aria-label="Core research areas">
+<article class="rf-card">
+  <div class="rf-card-heading"><span class="wp-glyph" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="16" height="16" rx="3"/><path d="M12 3v5m8-5v5M12 24v5m8-5v5M3 12h5m-5 8h5m16-8h5m-5 8h5"/><circle cx="12" cy="13" r="1.6"/><circle cx="20" cy="13" r="1.6"/><circle cx="16" cy="19" r="1.6"/><path d="m13.5 14.5 1.5 3m3.5-2.8-1.4 2.8"/></svg></span><div><h2>Channel estimation &amp; prediction</h2><p class="rf-subtitle">Deep learning and physical-layer intelligence</p></div></div>
+  <p class="rf-description">Developing data-driven techniques to estimate and predict time-varying wireless channels, with particular attention to accuracy, robustness and computational efficiency.</p>
+  <ul class="rf-tags" aria-label="Research topics"><li>Pilot-aided OFDM</li><li>Channel state information (CSI)</li><li>AI/ML-based prediction</li><li>UAV and terrestrial networks</li></ul>
+</article><article class="rf-card">
+  <div class="rf-card-heading"><span class="wp-glyph" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 2.6-6h14.8l2.6 6M4 16h24v8H4zM7 24v3m18-3v3M8 20h3m10 0h3M10 6q6-5 12 0M13 7q3-2 6 0"/></svg></span><div><h2>OTFS &amp; high-mobility communications</h2><p class="rf-subtitle">Vehicular and time-varying channels</p></div></div>
+  <p class="rf-description">Investigating channel estimation and symbol detection in doubly selective wireless channels, where high mobility introduces substantial Doppler effects. The focus is on reliable signal processing in vehicular and V2V communication scenarios.</p>
+  <ul class="rf-tags" aria-label="Research topics"><li>Delay–Doppler domain</li><li>OTFS modulation</li><li>High-mobility V2V</li><li>Doppler resilience</li></ul>
+</article><article class="rf-card">
+  <div class="rf-card-heading"><span class="wp-glyph" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-37 16 16)"><rect x="12" y="12" width="8" height="8" rx="2"/><rect x="3" y="10" width="7" height="12" rx="1"/><rect x="22" y="10" width="7" height="12" rx="1"/><path d="M5 14h3m-3 4h3m16-4h3m-3 4h3M10 16h2m8 0h2M16 12V7"/><path d="M12 4q4 4 8 0"/></g></svg></span><div><h2>LEO satellite communications</h2><p class="rf-subtitle">Non-terrestrial networks</p></div></div>
+  <p class="rf-description">Exploring robust channel estimation and prediction for LEO satellite links, where rapidly changing propagation dynamics and Doppler shifts challenge conventional terrestrial communication techniques.</p>
+  <ul class="rf-tags" aria-label="Research topics"><li>LEO satellite channels</li><li>Non-terrestrial networks</li><li>Doppler-aware estimation</li><li>CSI prediction</li></ul>
+</article><article class="rf-card">
+  <div class="rf-card-heading"><span class="wp-glyph" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="9" height="7" rx="2"/><rect x="20" y="4" width="9" height="7" rx="2"/><rect x="12" y="21" width="9" height="7" rx="2"/><path d="M12 7.5h8m-3.5 0V21m-4-5 4 5 4-5M4 15h5m-2 3 2-3-2-3"/></svg></span><div><h2>Adaptive early-exit AI</h2><p class="rf-subtitle">Low-complexity neural inference</p></div></div>
+  <p class="rf-description">Investigating adaptive-depth neural architectures that conditionally allocate computation according to the quality of intermediate estimates, balancing estimation accuracy and inference efficiency.</p>
+  <ul class="rf-tags" aria-label="Research topics"><li>Multi-exit architectures</li><li>Confidence calibration</li><li>Adaptive inference</li><li>Accuracy–complexity trade-offs</li></ul>
+</article><article class="rf-card">
+  <div class="rf-card-heading"><span class="wp-glyph" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="16" rx="6" ry="13"/><ellipse cx="16" cy="16" rx="6" ry="13" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="6" ry="13" transform="rotate(120 16 16)"/><circle cx="16" cy="16" r="2" fill="currentColor" stroke="none"/></svg></span><div><h2>Quantum beamforming</h2><p class="rf-subtitle">Quantum-assisted wireless optimization</p></div></div>
+  <p class="rf-description">Exploring quantum-assisted and hybrid classical–quantum optimization for wireless beamforming and related resource allocation problems, including the potential of QAOA-based solution approaches.</p>
+  <ul class="rf-tags" aria-label="Research topics"><li>QAOA</li><li>Beamforming optimization</li><li>Hybrid quantum–classical</li><li>Beyond-5G networks</li></ul>
+</article>
+</section>
+<section class="rf-bottom" aria-labelledby="research-publications">
+  <div><h2 id="research-publications">Research publications</h2><p>Explore journal and conference contributions related to these research areas.</p></div>
+  <div class="wp-actions"><a class="wp-primary" href="publications.html">View publications <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+<footer class="wp-footer"><div><span>© 2026 Muhammad Usman</span><span>Last updated: December 2026</span></div></footer>
+</body>
+</html>
